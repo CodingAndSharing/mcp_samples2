@@ -1,0 +1,4 @@
+sandbox
+venv
+.env
+**__pycache__**
